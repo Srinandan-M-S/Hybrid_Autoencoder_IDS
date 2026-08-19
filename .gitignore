@@ -1,0 +1,19 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data and generated model artifacts
+data/
+datasets/
+*.csv
+*.npy
+*.pkl
+*.keras
+*.h5
+
+# Operating-system files
+.DS_Store
+Thumbs.db
